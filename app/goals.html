@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savings goals — DompetKita</title>
+<meta name="description" content="The Hartono family's four savings goals: emergency fund, Bali holiday, a new motorbike and the kids' education fund.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="goals">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>What we are saving for</h1>
+<p class="lede">Four goals share one pot. November’s Rp 3.210.000 of saving was split by the family at the end of the month: Rp 1.500.000 to the emergency fund, Rp 800.000 to the Bali holiday, Rp 500.000 to the motorbike and Rp 410.000 to the education fund.</p>
+<p class="big" id="goals-total">…</p>
+
+<section class="grid two" id="goal-list"></section>
+
+<section style="margin-top:24px">
+<fieldset>
+<legend>Add to a goal</legend>
+<p class="muted small">Try it: pick a goal and an amount, and its bar moves at once. Nothing leaves this page.</p>
+<form id="goal-form">
+<div class="grid two">
+<label class="field">Goal
+<select id="goal-select">
+<option value="emergency">Emergency fund</option>
+<option value="holiday">Bali holiday</option>
+<option value="bike">New motorbike</option>
+<option value="education">Kids’ education fund</option>
+</select>
+</label>
+<label class="field">Amount (Rp)<input type="number" id="goal-amount" placeholder="e.g. 500000" min="1" step="50000"></label>
+</div>
+<div style="margin-top:14px"><button type="submit">Add savings</button></div>
+<p class="result" id="goal-note" hidden></p>
+</form>
+</fieldset>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>How long until each goal is full?</h2>
+<p class="muted">If the family keeps saving the same amount every month, here is the finish line for each goal — starting from the balances above.</p>
+<div class="controls">
+<label class="field" style="margin:0">Save each month (Rp)
+<input type="number" id="goal-calc-amount" value="3210000" min="0" step="100000">
+</label>
+</div>
+<div id="goal-calc-result">…</div>
+</section>
+
+<div class="callout"><strong>The order matters.</strong> The emergency fund comes first: until it reaches Rp 30.000.000, it takes the biggest share of every month’s saving. The Bali holiday is next — it is the only goal with a date on it (next school break). The motorbike can wait; the 2014 one still runs.</div>
+
+<div class="callout green"><strong>A plan to get there faster.</strong> Four steps free Rp 900.000 a month from December to February — the Bali holiday funds by February and the emergency fund reaches 92%. <a href="plan.html">See the three-month plan →</a></div>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

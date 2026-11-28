@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DompetKita — The Hartono Family Budget, November 2026</title>
+<meta name="description" content="One Jakarta family's November 2026 budget: income, spending, savings goals and bills, every rupiah accounted for.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="dashboard">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>November 2026 at a glance</h1>
+<p class="lede">Andi, Sari, Nara (9) and Bimo (6) live in a rented apartment in South Jakarta. This is their whole November: what came in, what went out, what was saved — every rupiah traced to a row in the ledger.</p>
+
+<section class="card flow" aria-label="November's money in one line">
+<h2>November's money, in one line</h2>
+<p class="muted">For every <strong>Rp 100</strong> that came in, <strong>Rp 84 went out</strong> and <strong>Rp 16 stayed</strong>.</p>
+<div class="flow-bar" role="img" aria-label="Income split into spending and saving">
+<div class="flow-spent" id="flow-spent"></div><div class="flow-saved" id="flow-saved"></div>
+</div>
+<div class="flow-legend">
+<span><span class="dot" style="background:#177a5b"></span>Income <strong id="flow-income-label">…</strong></span>
+<span><span class="dot" style="background:#c2572f"></span>Spent <strong id="flow-spent-label">…</strong> <span class="muted" id="flow-spent-pct">…</span></span>
+<span><span class="dot" style="background:#b98a1f"></span>Saved <strong id="flow-saved-label">…</strong> <span class="muted" id="flow-saved-pct">…</span></span>
+</div>
+</section>
+
+<section class="grid kpis" aria-label="November totals">
+<div class="card kpi"><div class="label">Income</div><div class="value" id="kpi-income">…</div><div class="sub">Two salaries + weekend freelance.</div></div>
+<div class="card kpi"><div class="label">Spent</div><div class="value" id="kpi-spent">…</div><div class="sub">41 transactions, all listed.</div></div>
+<div class="card kpi"><div class="label">Saved</div><div class="value good" id="kpi-saved">…</div><div class="sub" id="kpi-saved-rate">…</div></div>
+<div class="card kpi"><div class="label">Under budget</div><div class="value good" id="kpi-budget">…</div><div class="sub" id="kpi-budget-note">…</div></div>
+</section>
+
+<div class="callout">Two categories ran over budget this month — School &amp; kids by Rp 50.000 and Eating out &amp; fun by Rp 185.000. The other eight came in Rp 445.000 under, so November still finished Rp 210.000 under budget. <a href="budget.html">See the full budget →</a></div>
+
+<section class="grid two">
+<div class="card">
+<h2>Where the money went</h2>
+<p class="muted small">The five biggest categories, actual against budget.</p>
+<div id="top-categories"></div>
+<p><a href="budget.html">Full budget vs actual →</a></p>
+</div>
+<div class="card">
+<h2>Savings goals</h2>
+<p class="muted small">Four goals, one shared pot of Rp 37.550.000 saved so far.</p>
+<div id="goal-mini"></div>
+<p><a href="goals.html">Open the goals →</a></p>
+</div>
+</section>
+
+<section class="grid two" style="margin-top:16px">
+<div class="card">
+<h2>Recent spending</h2>
+<table>
+<thead><tr><th>Date</th><th>What</th><th>Category</th><th class="num">Amount</th></tr></thead>
+<tbody id="recent-list"></tbody>
+</table>
+<p><a href="expenses.html">All 41 transactions →</a></p>
+</div>
+<div class="card">
+<h2>December bills, coming up</h2>
+<p>The same nine bills recur in December: <strong id="dec-bills">…</strong></p>
+<p class="muted small">Rent, internet, electricity, water, mobile, streaming, school fees and two insurance premiums — all due between 1 and 25 December.</p>
+<p><a href="bills.html">November bills, all paid →</a></p>
+</div>
+</section>
+
+<section class="grid two" style="margin-top:16px">
+<div class="card">
+<h2>The December plan</h2>
+<p>Four concrete steps free <strong>Rp 900.000 a month</strong> — saving jumps from Rp 3.210.000 to <strong>Rp 4.110.000 (20,6%)</strong>. The Bali holiday funds by February; the emergency fund reaches 92%.</p>
+<p><a href="plan.html">See the three-month plan →</a></p>
+</div>
+<div class="card">
+<h2>Try it yourself</h2>
+<p>Move a slider on any flexible category and watch the saving rate and every goal’s finish date move with it. Rent, school and insurance stay put — only food, transport, fun, clothing and the odds and ends move.</p>
+<p><a href="simulator.html">Open the savings simulator →</a></p>
+</div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>How fast will the emergency fund fill?</h2>
+<p class="muted">The fund needs Rp 8.600.000 more to reach its Rp 30.000.000 target. Try a monthly amount:</p>
+<div class="controls">
+<label class="field" style="margin:0">Save each month (Rp)
+<input type="number" id="calc-amount" value="3210000" min="0" step="100000">
+</label>
+</div>
+<p class="result" id="calc-result">…</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the figures — DompetKita</title>
+<meta name="description" content="Who the Hartono family are, how their November 2026 budget was put together, and how every total on this site can be checked.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>About the figures</h1>
+<p class="lede">DompetKita shows one month of one family’s money, in full. This page says who they are, where the numbers came from, and how to check every total on the site.</p>
+
+<section class="card">
+<h2>The household</h2>
+<dl class="kv">
+<dt>Family</dt><dd>Andi (38, software engineer), Sari (36, primary school teacher), Nara (9) and Bimo (6).</dd>
+<dt>Home</dt><dd>A rented 3-bedroom apartment in South Jakarta. Rent Rp 4.200.000 a month, plus a Rp 300.000 service charge.</dd>
+<dt>Month</dt><dd>November 2026 — 30 days, 41 transactions, nine recurring bills.</dd>
+<dt>Income</dt><dd>Rp 20.000.000: Andi’s salary Rp 12.000.000, Sari’s Rp 6.500.000, weekend freelance design Rp 1.500.000.</dd>
+<dt>Vehicles</dt><dd>One motorbike (2014) and MRT/bus for the school run — no car, no car loan.</dd>
+</dl>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>How the numbers were put together</h2>
+<p>The family keeps a shared ledger: every payment is written down the day it happens, with its receipt kept for the fixed bills. At the end of the month the rows are grouped into ten categories, the categories are counted against the budget set on the 1st, and what is left becomes the month’s saving — split across the four goals the same evening.</p>
+<p>The site works the same way: a single data file holds every row, and every total on every page is computed from those rows. Nothing is typed twice, so a page cannot disagree with another page.</p>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>Check the arithmetic</h2>
+<p class="muted">Each line below is computed live from the same rows the rest of the site uses.</p>
+<table>
+<thead><tr><th>Figure</th><th>How it is counted</th><th class="num">Total</th></tr></thead>
+<tbody id="check-table"></tbody>
+</table>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>What this site does not claim</h2>
+<ul class="tight">
+<li>It is one family’s month, not an average: a household earning Rp 20.000.000 in Jakarta is comfortable, not typical, and the site never presents its numbers as anyone else’s.</li>
+<li>Prices are November 2026 Jakarta prices — fuel, groceries and school fees move, and next month’s figures will differ.</li>
+<li>The six-month trend (June–November) shows monthly totals only; September and October are kept as category totals, and the day-by-day ledger is kept for November alone.</li>
+<li>The Jakarta and national averages on the <a href="compare.html">How we compare</a> page come from BPS’s Susenas survey of March 2025 — named on that page, with the definitions spelled out.</li>
+<li>Goals are balances as of 30 November 2026. The family has been building them since the start of the year, so they are larger than six months of saving alone.</li>
+</ul>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>About this site</h2>
+<p>DompetKita was built for make.fun’s “Make the best household budget site” bounty: a working household budget site, built from static files with no network requests, that runs on a desktop and on a phone. Its design, text and figures are original. The charts are drawn by hand on canvas from the family’s own data file, and every control — the filters, the search, the calculators, the add-a-transaction form — works in the browser, with nothing sent anywhere.</p>
+<p class="muted">Questions about a figure? Every number traces to a row on the <a href="expenses.html">Expenses</a> page or a line in the check table above.</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

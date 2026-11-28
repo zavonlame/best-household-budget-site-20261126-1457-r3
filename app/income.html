@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Income — DompetKita</title>
+<meta name="description" content="Where the Hartono family's Rp 20.000.000 November income comes from, and how it splits across needs, wants and savings.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="income">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>Where the money comes from</h1>
+<p class="lede">Rp 20.000.000 came in during November: two salaries and a little freelance work. Andi’s salary is 60% of it, Sari’s 32,5%, freelance 7,5% — so a slow freelance month barely moves the total, and the budget is built on the two salaries alone.</p>
+
+<section class="card">
+<h2>November income</h2>
+<div id="income-bars"></div>
+<p class="muted small">Total: <strong>Rp 20.000.000</strong>. The freelance work — two small brand jobs done on weekends — is a bonus, never counted on in the budget.</p>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>Against the 50 / 30 / 20 rule</h2>
+<p class="muted">The old rule says 50% for needs, 30% for wants, 20% for savings. Jakarta rent pushes this family’s needs to 72,0% — so their wants run lean at 11,9% and savings at 16,1% instead. The rule is a compass here, not a pass mark.</p>
+<div id="rule-rows"></div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>What if freelance grows?</h2>
+<p class="muted">Drag the slider: if Andi’s weekend design work brings in more, every extra rupiah goes straight to savings — spending stays at November’s Rp 16.790.000.</p>
+<div class="controls">
+<label class="field" style="margin:0;flex:1;min-width:240px">Freelance income (Rp / month)
+<input type="range" id="freelance-slider" min="0" max="3000000" step="250000" value="1500000" style="width:100%">
+</label>
+</div>
+<p class="result" id="freelance-result">…</p>
+</section>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

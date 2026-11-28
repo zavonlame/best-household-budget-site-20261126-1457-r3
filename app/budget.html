@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Budget vs actual — DompetKita</title>
+<meta name="description" content="The Hartono family's November 2026 budget against what they actually spent, category by category.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="budget">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>The November budget</h1>
+<p class="lede">Ten categories, planned at the start of the month and counted at the end of it. The family budgeted Rp 17.000.000 and spent Rp 16.790.000 — Rp 210.000 under. The bar shows each category against its own budget; red means over.</p>
+
+<div class="controls" role="group" aria-label="Filter categories">
+<button class="ghost" data-budget-filter="all" aria-pressed="true">All categories</button>
+<button class="ghost" data-budget-filter="over" aria-pressed="false">Over budget</button>
+<button class="ghost" data-budget-filter="under" aria-pressed="false">Under budget</button>
+<span class="muted small" id="budget-count">…</span>
+</div>
+
+<div class="card flat" style="padding:0">
+<table>
+<thead><tr><th>Category</th><th class="num">Budget</th><th class="num">Actual</th><th class="num">Difference</th><th class="num">Share of spending</th><th>Against budget</th></tr></thead>
+<tbody id="budget-body"></tbody>
+<tfoot><tr class="total"><td>Total</td><td class="num">Rp 17.000.000</td><td class="num">Rp 16.790.000</td><td class="num diff">− Rp 210.000</td><td class="num">100,0%</td><td></td></tr></tfoot>
+</table>
+</div>
+
+<div class="callout red"><strong>What went over, and why.</strong> School &amp; kids ran Rp 50.000 over: Nara needed new school books in the first week (Rp 120.000). Eating out &amp; fun ran Rp 185.000 over: Sari’s birthday dinner on 21 November (Rp 385.000) plus a weekend dinner on the 28th. Both were choices, not surprises — the family saw them coming and let the other categories absorb them.</div>
+
+<div class="callout green"><strong>What came in under.</strong> Health was the biggest saver (Rp 180.000 under: no doctor visits, just a pharmacy run, a dental check-up and vitamins). Food came in Rp 80.000 under thanks to two cheap wet-market weeks. Nothing was cut to force the result — the month simply cost less than planned.</div>
+
+<p class="muted">How the budget is set: housing, school fees and insurance are fixed bills, so their budgets are the bills themselves. Food, transport and utilities are set from the average of the last three months. Fun, clothing and miscellaneous are caps the family agrees on together at the start of the month. <a href="about.html">How every figure is checked →</a></p>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

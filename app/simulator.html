@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savings simulator — DompetKita</title>
+<meta name="description" content="Try cutting a category and see what it does to the Hartono family's saving: new saving rate, and how fast each goal fills.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="simulator">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>What if we spent a little less?</h1>
+<p class="lede">November’s saving was Rp 3.210.000 — 16,1% of income. Move the sliders below and see what each cut does: the new saving, the new rate, and how many months sooner each goal fills. Only the five flexible categories move; rent, utilities, school, health and insurance are fixed in the short run.</p>
+
+<section class="card">
+<h2>Try a cut</h2>
+<p class="muted small">Drag a slider to cut that category by up to half. Everything updates at once.</p>
+<div id="sim-sliders"></div>
+<div class="controls" role="group" aria-label="Presets" style="margin-top:16px">
+<button class="ghost" data-sim-preset="none" aria-pressed="true">No change</button>
+<button class="ghost" data-sim-preset="gentle" aria-pressed="false">Gentle −10% on flexible</button>
+<button class="ghost" data-sim-preset="plan" aria-pressed="false">The December plan</button>
+<button class="ghost" data-sim-preset="bold" aria-pressed="false">Bold −25% on flexible</button>
+</div>
+</section>
+
+<section class="grid two" style="margin-top:16px">
+<div class="card">
+<h2>What changes</h2>
+<p class="big" id="sim-saving">…</p>
+<p id="sim-detail">…</p>
+<p class="muted small">Flexible spending is Rp 7.572.000 of November’s Rp 16.790.000. The other Rp 9.218.000 — housing, utilities, school, health, insurance — does not move in this simulator.</p>
+</div>
+<div class="card">
+<h2>Goals fill sooner</h2>
+<p class="muted small">Months to full at the new monthly saving, against the usual Rp 3.210.000.</p>
+<table>
+<thead><tr><th>Goal</th><th class="num">Now</th><th class="num">With your cuts</th></tr></thead>
+<tbody id="sim-goals"></tbody>
+</table>
+</div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>Aim at a saving rate</h2>
+<p class="muted">Pick the rate you want, and the simulator works out the cut it takes — spread across the flexible categories in proportion to what they cost now.</p>
+<div class="controls">
+<label class="field" style="margin:0">Target saving rate (% of income)
+<input type="number" id="target-rate" value="20" min="0" max="45" step="1">
+</label>
+<button id="target-apply" type="button">Work out the cut</button>
+</div>
+<p class="result" id="target-result">…</p>
+</section>
+
+<div class="callout green">The family’s own December plan cuts Rp 900.000 a month — Rp 4.110.000 saved, a 20,6% rate — and funds the Bali holiday by February. <a href="plan.html">See the full plan →</a></div>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

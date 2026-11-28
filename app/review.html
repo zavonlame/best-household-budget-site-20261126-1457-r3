@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 in review — DompetKita</title>
+<meta name="description" content="June to November 2026: what the Hartono family earned, spent and saved across six months.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="review">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>2026 so far: six months of the family budget</h1>
+<p class="lede">June to November 2026 — six months, Rp 120.000.000 in, Rp 100.900.000 out, Rp 19.100.000 saved. Every month left something over; August left the most.</p>
+
+<section class="grid kpis" aria-label="Six-month totals">
+<div class="card kpi"><div class="label">Saved in six months</div><div class="value good" id="rev-saved">…</div><div class="sub">June to November leftovers added up.</div></div>
+<div class="card kpi"><div class="label">Average saving rate</div><div class="value good" id="rev-rate">…</div><div class="sub">Of Rp 120.000.000 of income.</div></div>
+<div class="card kpi"><div class="label">Best month</div><div class="value" id="rev-best">…</div><div class="sub" id="rev-best-note">…</div></div>
+<div class="card kpi"><div class="label">Total income</div><div class="value" id="rev-income">…</div><div class="sub">Six months, near Rp 20.000.000 each.</div></div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>Income vs spending, month by month</h2>
+<canvas class="chart" id="review-chart"></canvas>
+<p class="chart-note" id="review-note">…</p>
+<div class="controls" role="group" aria-label="Chart type">
+<button class="ghost" data-review-trend="bars" aria-pressed="true">Bars</button>
+<button class="ghost" data-review-trend="line" aria-pressed="false">Savings line</button>
+</div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>The six months, in numbers</h2>
+<table>
+<thead><tr><th>Month</th><th class="num">Income</th><th class="num">Spent</th><th class="num">Saved</th><th class="num">Rate</th></tr></thead>
+<tbody id="review-months"></tbody>
+</table>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>What the year taught us</h2>
+<ul class="tight">
+<li><strong>August was the best saver.</strong> Rp 3.520.000 stayed (17,6%) on the same Rp 20.000.000 income as most months — spending was the lowest of the six, Rp 16.480.000.</li>
+<li><strong>July was the thinnest.</strong> Rp 2.880.000 saved (14,4%), the only month under 15% — spending ran to Rp 17.120.000.</li>
+<li><strong>September was the dearest.</strong> Rp 17.350.000 spent, driven by Rp 2.300.000 of school costs when the new term started.</li>
+<li><strong>Six months, Rp 19.100.000 saved — Rp 3.183.333 a month on average</strong> — and not one month in the red.</li>
+<li><strong>November’s plan lifts the rate to 20,6%.</strong> The December–February plan frees Rp 900.000 a month, which would make the next three months the best of the year and fund the Bali holiday by February.</li>
+</ul>
+</section>
+
+<p class="muted">Every number above is computed from the six-month table in <a href="about.html">About the figures</a>. <a href="insights.html">What November itself taught us →</a></p>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>

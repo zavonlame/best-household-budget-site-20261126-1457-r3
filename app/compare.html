@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How we compare — DompetKita</title>
+<meta name="description" content="The Hartono family's spending against the Jakarta and national averages from BPS Susenas March 2025: per-person spending, the food share, and what the gap means.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="compare">
+<header class="site"><div class="wrap">
+<div class="brand-row"><a class="brand" href="index.html">DompetKita</a><span class="tagline">The Hartono family budget · South Jakarta · November 2026</span></div>
+<nav class="main">
+<a href="index.html">Dashboard</a><a href="budget.html">Budget</a><a href="expenses.html">Expenses</a><a href="income.html">Income</a><a href="goals.html">Goals</a><a href="bills.html">Bills</a><a href="calendar.html">Calendar</a><a href="insights.html">Insights</a><a href="simulator.html">Simulator</a><a href="plan.html">Plan</a><a href="compare.html">Compare</a><a href="review.html">Review</a><a href="about.html">About</a>
+</nav></div></header>
+<main><div class="wrap">
+<h1>How we compare</h1>
+<p class="lede">One family’s month against the averages. The benchmarks below are the real figures from BPS’s Susenas survey of March 2025 — average monthly spending per person. The Hartonos are four people, so their per-person figures are the household totals divided by four.</p>
+
+<section class="card">
+<h2>Spending per person, per month</h2>
+<table>
+<thead><tr><th>Whose spending</th><th class="num">Per person</th><th class="num">A household of four</th></tr></thead>
+<tbody id="compare-table"></tbody>
+</table>
+<p class="muted small" id="compare-source">…</p>
+</section>
+
+<section class="grid two" style="margin-top:16px">
+<div class="card">
+<h2>The food share tells the story</h2>
+<p class="big" id="compare-foodshare">…</p>
+<p id="compare-foodnote">…</p>
+<p class="muted small">This is Engel’s law in one household: as income rises, the share spent on food falls. The average Jakarta resident spends 38,9% of their money on food; the Hartonos spend 26,7% — and the gap goes mostly to housing and school.</p>
+</div>
+<div class="card">
+<h2>Where the Hartonos sit</h2>
+<ul class="tight" id="compare-findings"></ul>
+</div>
+</section>
+
+<section class="card" style="margin-top:16px">
+<h2>Read the comparison honestly</h2>
+<ul class="tight">
+<li><strong>Definitions differ.</strong> BPS counts prepared food — takeaway and eating out — under food. This site counts dinners out under “Eating out &amp; fun”, so the food comparison above adds the Hartonos’ Rp 1.056.000 of November dinners back in before comparing. Even then, their food is just under the Jakarta average.</li>
+<li><strong>Averages hide the spread.</strong> South Jakarta’s average is pulled up by its richest households; a family can sit above the average and still feel stretched, or below it and feel comfortable.</li>
+<li><strong>One month is not a year.</strong> November had a birthday dinner and new school books; another month would look a little different. The six-month trend on the <a href="insights.html">Insights</a> page is the steadier picture.</li>
+<li><strong>Above average is not a boast.</strong> The Hartonos earn Rp 20.000.000 a month — comfortable, not typical — and the site never presents their numbers as anyone else’s.</li>
+</ul>
+</section>
+</div></main>
+<footer class="site"><div class="wrap"><span>DompetKita — the Hartono family budget, November 2026. Figures are the family’s own November records; every total is computed from the rows shown.</span><span>Built for make.fun’s “Make the best household budget site” bounty.</span></div></footer>
+<script type="module" src="site.js"></script>
+</body>
+</html>
